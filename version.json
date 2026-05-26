@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "release_date": "2024-05-26",
-    "notes": "Versão inicial estável com Auto-Update e Dashboard Premium."
+    "notes": "Versão 1.1.0: Integração com funcionalidades do Kudu (Privacy Shield, Secure Delete, Browser/Game Cleanup, Debloater)."
 }

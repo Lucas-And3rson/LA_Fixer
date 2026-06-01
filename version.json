@@ -1,5 +1,5 @@
 {
-    "version": "1.1.0",
-    "release_date": "2024-05-26",
-    "notes": "Versão 1.1.0: Integração com funcionalidades do Kudu (Privacy Shield, Secure Delete, Browser/Game Cleanup, Debloater)."
+    "version": "1.2.0",
+    "release_date": "2024-05-27",
+    "notes": "Versão 1.2.0: Execução silenciosa, suporte a drivers, limpeza de quarentena e melhorias de estabilidade."
 }
